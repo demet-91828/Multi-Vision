@@ -1,0 +1,6 @@
+{
+  "name": "Mindstone",
+  "description": "Birden fazla yapay zeka motorunu ve bilişsel zihin katmanını tek bir uyumlu bilinçte sentezleyen çoklu yapay zeka stüdyosu.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
